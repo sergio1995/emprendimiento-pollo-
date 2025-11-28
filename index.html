@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pollos Frescos - Calidad y Frescura Garantizada</title>
+    <meta name="description" content="Venta de pollos despresados frescos y de alta calidad. Pechuga, alas, muslos y piernas. Servicio a domicilio.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Pollos<span class="highlight">Frescos</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+            </ul>
+            <div class="nav-contact">
+                <a href="tel:3223685178" class="btn-call">
+                    <i class="fas fa-phone-alt"></i> 322 368 5178
+                </a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Calidad y Frescura <br>en Cada Corte</h1>
+            <p>Pollo despresado fresco, higiénico y listo para cocinar. Llevamos lo mejor del campo a tu mesa.</p>
+            <div class="hero-buttons">
+                <a href="#pedidos" class="btn btn-primary">Hacer Pedido Ahora</a>
+                <a href="tel:3223685178" class="btn btn-secondary"><i class="fas fa-phone"></i> Llamar</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>¿Por Qué Elegirnos?</h2>
+                <p>Experiencia y compromiso en cada entrega</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Frescura Garantizada</h3>
+                    <p>Productos seleccionados diariamente para asegurar la máxima frescura y sabor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Higiene Total</h3>
+                    <p>Procesos de despresado y empaque bajo estrictas normas de higiene y seguridad.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Servicio ágil para que tengas tus productos listos para cocinar cuando los necesites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="products section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Nuestros Productos</h2>
+                <p>Cortes uniformes y listos para tus mejores recetas</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/pechuga.png" alt="Pechuga de Pollo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pechuga</h3>
+                        <p>Filete limpio, sin hueso y sin piel. Ideal para la plancha o apanar.</p>
+                        <a href="#pedidos" class="btn-text">Pedir <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/alas.png" alt="Alas de Pollo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Alas</h3>
+                        <p>Perfectas para asar o freír. Frescas y con excelente carnosidad.</p>
+                        <a href="#pedidos" class="btn-text">Pedir <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/piernas.png" alt="Piernas de Pollo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Piernas</h3>
+                        <p>Jugosas y tiernas. El corte favorito para guisos y horneados.</p>
+                        <a href="#pedidos" class="btn-text">Pedir <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Using hero image as placeholder for combo/muslos since we hit rate limit -->
+                        <img src="assets/images/hero.png" alt="Combos de Pollo" style="object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <h3>Combos Familiares</h3>
+                        <p>Variedad de cortes para toda la semana. Ahorra comprando en combo.</p>
+                        <a href="#pedidos" class="btn-text">Pedir <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Mission/Vision) -->
+    <section id="nosotros" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Nuestra Misión y Visión</h2>
+                    <div class="mission-box">
+                        <h3><i class="fas fa-bullseye"></i> Misión</h3>
+                        <p>“Ofrecer pollo despresado fresco, higiénico y de excelente calidad, garantizando cortes uniformes y un servicio rápido que facilite la preparación de alimentos a hogares y negocios.”</p>
+                    </div>
+                    <div class="vision-box">
+                        <h3><i class="fas fa-eye"></i> Visión</h3>
+                        <p>“Ser la empresa líder en distribución de pollo despresado en la región, reconocida por la calidad, frescura y confianza que brindamos a nuestros clientes.”</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/hero.png" alt="Nuestra Calidad">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonios" class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Lo Que Dicen Nuestros Clientes</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"La frescura se nota desde que abres el paquete. Me encanta que venga ya despresado y limpio, me ahorra mucho tiempo."</p>
+                    <h4>María González</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excelente servicio. Llamé y en menos de una hora ya tenía el pedido en mi casa. Muy recomendado."</p>
+                    <h4>Carlos Ramírez</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Los cortes son muy uniformes y de buen tamaño. Ideal para mi negocio de comidas rápidas."</p>
+                    <h4>Restaurante El Sabor</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="pedidos" class="order-section section-padding">
+        <div class="container">
+            <div class="order-container">
+                <div class="order-info">
+                    <h2>Realiza tu Pedido</h2>
+                    <p>Completa el formulario y nos pondremos en contacto contigo para confirmar tu pedido.</p>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone-alt"></i> 322 368 5178</li>
+                        <li><i class="fas fa-envelope"></i> pedidos@pollosfrescos.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Entregas en toda la ciudad</li>
+                    </ul>
+                </div>
+                <form class="order-form" id="orderForm">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Dirección de Entrega</label>
+                        <input type="text" id="address" name="address" required placeholder="Calle 123 # 45-67">
+                    </div>
+                    <div class="form-group">
+                        <label for="product">Producto</label>
+                        <select id="product" name="product">
+                            <option value="pechuga">Pechuga</option>
+                            <option value="alas">Alas</option>
+                            <option value="piernas">Piernas</option>
+                            <option value="muslos">Muslos</option>
+                            <option value="combo">Combo Familiar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Cantidad (Libras/Unidades)</label>
+                        <input type="number" id="quantity" name="quantity" required min="1" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery">Método de Entrega</label>
+                        <select id="delivery" name="delivery">
+                            <option value="domicilio">Domicilio</option>
+                            <option value="recoger">Recoger en tienda</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Pedido</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Pollos<span>Frescos</span></h2>
+                <p>Calidad y confianza en tu mesa.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2023 Pollos Frescos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
